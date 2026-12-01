@@ -67,7 +67,6 @@
     <PackageReference Include="Microsoft.VisualStudio.Internal.MicroBuild.VisualStudio" ExcludeAssets="All" />
     <PackageReference Include="Nerdbank.GitVersioning" />
     <PackageReference Include="Nullable" ExcludeAssets="All" />
-    <PackageReference Include="StyleCop.Analyzers.Unstable" ExcludeAssets="All" />
     <PackageReference Include="StyleCop.Analyzers" ExcludeAssets="All" />
   </ItemGroup>
   <ItemGroup>
